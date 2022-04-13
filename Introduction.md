@@ -1,5 +1,9 @@
 # Custom Object Detection using YOLO v5 in java
 This wiki document contains information about the different libraries/frameworks that we are using in order to achieve custom object detection in Java.
+
+## Flowchart
+![Project Flowchart](https://drive.google.com/file/d/1T_w9JEKBvlx-bSP7BxmiyZ2WWaa6Cvs4/view?usp=sharing)
+
 ## [YOLO Algorithm](https://github.com/ultralytics/yolov5)
 * YOLO is an abbreviation for the term ‘You Only Look Once’. 
 * It is an algorithm that uses neural networks to provide real-time object detection.
