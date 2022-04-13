@@ -15,5 +15,12 @@ This wiki document contains information about the different libraries/frameworks
 * Or you can integrate your Models created with TensorFlow, PyTorch, ONNX, Apache MXNet into the Java application.
 * DJL makes it easy to integrate your java application with DL Models.
 
+## [Makesense.ai](www.makesense.ai)
+* We are using this online software to annotate and label our images to create our dataset.
+
+## [Roboflow](https://roboflow.com/)
+* Roboflow provides lot of functionalities to our dataset like - Annotation, Augmentation, Exporting.
+* Here we are using Roboflow in order to augment our dataset.
+
 
 
