@@ -66,6 +66,8 @@ For more about Annotation watch this Video Playlist - [ANNOTATING IMAGES ON MAKE
 
 (C) If there more than number of same object in the image, annotate each of them in a different box.
 
+# 4.Importing the annotated dataset to our PC:
+
 After annotating all the images , Export the Images with their annotations to your PC in YOLO Format as shown in the below figure,
 
 ![s6](https://user-images.githubusercontent.com/103414951/163516134-894a3067-afe3-4326-9d85-be23a254aa8d.png)
